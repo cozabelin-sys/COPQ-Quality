@@ -80,6 +80,5 @@ This project uses a **professional dimensional model**, which improves performan
 Quality Engineering / Data Analyst  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Abelardo%20Cortez-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abelardo-cortez-jara-767141262)
 
-
 ---
 ``
