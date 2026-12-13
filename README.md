@@ -78,7 +78,7 @@ This project uses a **professional dimensional model**, which improves performan
 ## 👤 Author
 **Abelardo Cortez Jara**  
 Quality Engineering / Data Analyst  
-(Insert LinkedIn or email here)
+(www.linkedin.com/in/abelardo-cortez-jara-767141262)
 [![LinkedIn](www.linkedin.com/in/abelardo-cortez-jara-767141262)
 [![Email](cozabelin@gmail.com)
 
