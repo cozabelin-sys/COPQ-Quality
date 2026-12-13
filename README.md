@@ -1,0 +1,1 @@
+An end‑to‑end analytics project for Manufacturing Quality (Claims) and COPQ (Cost of Poor Quality) using a clean Star Schema, SQL analysis, Python automation, and a reusable Power BI dashboard template. This repository is designed as a complete data portfolio project for Data Analyst / BI Analyst / Quality Engineering roles.
